@@ -1,8 +1,8 @@
-v1.2.0 (incoming patch)
-- *new* Compact_Table - compact version of Table (less memory usage but slightly slower)
-- *new* Tiny_Table - table on stack
-- *new* sample04 (Work In Progress)
-- *new* sample05 - Table and Compact_Table comparison
+v1.2.0 
+- \*new\* Compact_Table - compact version of Table (less memory usage but slower)
+- \*new\* Tiny_Table - table on stack
+- \*new\* sample04 - Tiny_Table usage
+- \*new\* sample05 - Tiny_Table, Table and Compact_Table comparison
 
 v1.1.2 
 - Table update
