@@ -3,6 +3,7 @@ v1.2.1
 - \*new\* **View filter** – an additional way to filter entities for a View.
 - **Iterator bug fix** 
 - **Improved object validation**.
+- \*new\* sample06
 
 v1.2.0 
 - \*new\* Compact_Table - compact version of Table (less memory usage but slower)
