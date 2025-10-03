@@ -1,3 +1,9 @@
+v1.2.1
+- \*new\* **Tag_Table** – used when you only want to tag an entity; can be useful with views.
+- \*new\* **View filter** – an additional way to filter entities for a View.
+- **Iterator bug fix** 
+- **Improved object validation**.
+
 v1.2.0 
 - \*new\* Compact_Table - compact version of Table (less memory usage but slower)
 - \*new\* Tiny_Table - table on stack
