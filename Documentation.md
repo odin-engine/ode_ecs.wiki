@@ -1,3 +1,7 @@
+# Samples
+
+I highly recommend going through the [samples](https://github.com/odin-engine/ode_ecs/tree/main/samples) to learn about ODE_ECS functionality. I tried to demonstrate all the main features in the samples.
+
 # How to read source code
 
 To check the main **ODE\_ECSD** procedures, you can go to [ecs.odin](https://github.com/odin-engine/ode_ecs/blob/main/ecs.odin) and scroll down to the **aliases** section. Those are the main or most commonly used procedures, though not all of them.
