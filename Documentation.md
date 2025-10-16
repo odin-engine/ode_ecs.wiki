@@ -1,3 +1,5 @@
+# If you have any questions about ODE_ECS or encounter any issues, please open an issue ticket, and I’ll try to answer, fix, or add new functionality.
+
 # Samples
 
 I highly recommend going through the [samples](https://github.com/odin-engine/ode_ecs/tree/main/samples) to learn about ODE_ECS functionality. I tried to demonstrate all the main features in the samples.
