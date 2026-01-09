@@ -4,6 +4,20 @@
 
 I highly recommend going through the [samples](https://github.com/odin-engine/ode_ecs/tree/main/samples) to learn about ODE_ECS functionality. I tried to demonstrate all the main features in the samples.
 
+* [Sample01](https://github.com/odin-engine/ode_ecs/blob/main/samples/sample01/main.odin) – A basic sample with 100,000 entities that demonstrates how to use tables and views.
+* [Sample02](https://github.com/odin-engine/ode_ecs/blob/main/samples/sample02/main.odin) – Demonstrates how to optimize your ECS (Approach 1 vs. Approach 2).
+* [Sample03](https://github.com/odin-engine/ode_ecs/blob/main/samples/sample03/main.odin) – Demonstrates the benefits of the View approach versus the Archetype approach in ECS.
+* [Sample04](https://github.com/odin-engine/ode_ecs/blob/main/samples/sample04/main.odin) – Demonstrates:
+
+    * How to use `Tiny_Table`
+    * How to use a View on top of different table types (`Tiny_Table`, `Table`, and `Compact_Table`)
+    * An example of a tags table
+    * An example of a bool table
+
+* [Sample05](https://github.com/odin-engine/ode_ecs/blob/main/samples/sample05/main.odin) – Compares `Table` vs. `Compact_Table`, and `Tiny_Table` vs. `Compact_Table` vs. `Table`.
+* [Sample06](https://github.com/odin-engine/ode_ecs/blob/main/samples/sample06/main.odin) – Demonstrates how to use `Tag_Table` and View filtering.
+
+
 # How to read source code
 
 To check the main **ODE\_ECS** procedures, you can go to [ecs.odin](https://github.com/odin-engine/ode_ecs/blob/main/ecs.odin) and scroll down to the **aliases** section. Those are the main or most commonly used procedures, though not all of them.
