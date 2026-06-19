@@ -75,4 +75,4 @@ Views can be created on top of a mix of `Table`s, `Tag_Table`s, `Compact_Table`s
 
 [Sample05](https://github.com/odin-engine/ode_ecs/blob/main/samples/sample05/main.odin) shows memory usage and speed comparisons between `Table`, `Compact_Table`, and `Tiny_Table`.
 
-> **NOTE:** Use `Compact_Table` if you want to save memory at the cost of speed, but only if its capacity is much lower than your database entity capacity. If its capacity is close to the database entity capacity, `Table` will be faster and use less memory.
+> **NOTE:** Use Compact_Table to save memory when its capacity is much lower than the database entity capacity. Iteration speed is about the same as Table, but per-entity lookups and add/remove are slower (hash map vs. direct array). If the capacity is close to the entity capacity, Table is faster on lookups and uses less memory.
