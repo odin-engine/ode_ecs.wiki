@@ -1,4 +1,4 @@
-# Extended benchmark results: ODE_ECS vs moecs
+# Extended benchmark results: ODE_ECS vs moecs (as of 6/30/2026)
 
 These results are expected purely because of architectural differences: ODE_ECS uses a relational database-like approach (with tables for components and views), while moecs uses an archetype approach.
 
