@@ -117,3 +117,7 @@ A View filter is a `proc` that you can pass to `ecs.view_init` to filter view da
 The `my_filter` proc determines whether an entity (and its components) will be added to the view.
 
 Check [Sample06](https://github.com/odin-engine/ode_ecs/blob/main/samples/sample06/main.odin) for an example of how to use a View filter.
+
+# Benchmarks
+
+- ODE_ECS vs moecs benchmark is [here](https://github.com/zm69/ecs_bench).
