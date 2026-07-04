@@ -1,6 +1,8 @@
 **v1.2.3**
+* Defer tail-swap feature (pause/resume/pack).
 * Added a dense (aligned) path optimization for Views (~2x speed increase if the view and tables are aligned).
-* Bug fixes.
+* Other speed optimizations.
+* Improvements and bug fixes.
 
 **v1.2.2**
 * Added new procedures: `view__rerun_filter` and `table__rerun_views_filters`.
