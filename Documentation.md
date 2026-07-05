@@ -118,7 +118,6 @@ The `my_filter` proc determines whether an entity (and its components) will be a
 
 Check [Sample06](https://github.com/odin-engine/ode_ecs/blob/main/samples/sample06/main.odin) for an example of how to use a View filter.
 
----
 # Performance tuning
 
 ODE_ECS ships with a micro-benchmark suite in `benchmarks/` — the referee for any performance work on the library. Run it before and after a change and compare ns/op:
@@ -136,7 +135,6 @@ Compiler flags that matter for release builds of your game:
 - `-no-bounds-check` — disables bounds checking globally. The library already annotates its provably-safe hot paths with `#no_bounds_check`, so this mostly affects your own code.
 - `-microarch:native` — allows the compiler to use your CPU's full instruction set.
 
----
 # Benchmarks
 
 - ODE_ECS vs moecs benchmark is [here](https://github.com/zm69/ecs_bench).
