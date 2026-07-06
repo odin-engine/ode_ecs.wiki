@@ -1,6 +1,7 @@
 **v1.2.3**
-* Defer tail-swap feature (pause/resume/pack).
-* Added a dense (aligned) path optimization for Views (~2x speed increase if the view and tables are aligned).
+* \*new\* Defer tail-swap feature (pause/resume/pack).
+* \*new\* Relations_Table (parent/child entity relations) feature.
+* \*new\* Added a dense (aligned) path optimization for Views (~2x speed increase if the view and tables are aligned).
 * Other speed optimizations.
 * Improvements and bug fixes.
 
