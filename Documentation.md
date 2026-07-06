@@ -96,4 +96,4 @@ Compiler flags that matter for release builds of your game:
 
 # Benchmarks
 
-- ODE_ECS vs moecs benchmark is [here](https://github.com/zm69/ecs_bench).
+- ODE_ECS vs moecs vs odecs benchmark is [here](https://github.com/zm69/ecs_bench).
