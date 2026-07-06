@@ -77,47 +77,6 @@ Views can be created on top of a mix of `Table`s, `Tag_Table`s, `Compact_Table`s
 
 > **NOTE:** Use Compact_Table to save memory when its capacity is much lower than the database entity capacity. Iteration speed is about the same as Table, but per-entity lookups and add/remove are slower (hash map vs. direct array). If the capacity is close to the entity capacity, Table is faster on lookups and uses less memory.
 
-# Advanced
-
-### View Filter
-
-A View filter is a `proc` that you can pass to `ecs.view_init` to filter view data:
-
-```odin
-    view: ecs.View
-
-    My_User_Data :: struct {
-        human_eid: ecs.entity_id,
-        chair_eid: ecs.entity_id,
-    }
-
-    // if this proc returns true, the entity (and its components) will be added to the view
-    my_filter :: proc(row: ^ecs.View_Row, user_data: rawptr = nil) -> bool {
-        if user_data == nil do return false
-
-        eid := ecs.get_entity(row)
-        data := (^My_User_Data)(user_data)
-
-        // using entities saved in user_data
-        if eid == data.human_eid || eid == data.chair_eid do return true 
-
-        return false
-    }
-
-    my_user_data := My_User_Data{
-        human_eid = human,
-        chair_eid = chair,
-    }
-
-    view.user_data = &my_user_data  // set user_data!
-
-    err = ecs.view_init(&view, &db, {&is_alive_table}, my_filter)
-```
-
-The `my_filter` proc determines whether an entity (and its components) will be added to the view.
-
-Check [Sample06](https://github.com/odin-engine/ode_ecs/blob/main/samples/sample06/main.odin) for an example of how to use a View filter.
-
 # Performance tuning
 
 ODE_ECS ships with a micro-benchmark suite in `benchmarks/` — the referee for any performance work on the library. Run it before and after a change and compare ns/op:
